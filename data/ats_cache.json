@@ -258,6 +258,13 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
+ "Campari Group": {
+  "ats": "generic",
+  "checked": "2026-12-01",
+  "id": "https://www.camparigroup.com/en/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Capgemini": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -491,7 +498,7 @@
  },
  "Feedzai": {
   "ats": "generic",
-  "checked": "2026-11-16",
+  "checked": "2026-12-01",
   "id": "https://careers.feedzai.com/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -780,20 +787,6 @@
   "ats": "generic",
   "checked": "2026-11-26",
   "id": "https://lovable.dev/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Maersk": {
-  "ats": "generic",
-  "checked": "2026-11-22",
-  "id": "https://www.maersk.com/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Mango": {
-  "ats": "generic",
-  "checked": "2026-11-26",
-  "id": "https://jobs.mango.com/",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -1107,7 +1100,7 @@
  },
  "Rimac Group": {
   "ats": "generic",
-  "checked": "2026-11-16",
+  "checked": "2026-12-01",
   "id": "https://careers.rimac-group.com",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1343,13 +1336,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Tesco": {
-  "ats": "generic",
-  "checked": "2026-11-26",
-  "id": "https://www.tesco.com/careers/en-GB",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Thales": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -1555,7 +1541,7 @@
  },
  "Ørsted": {
   "ats": "generic",
-  "checked": "2026-11-16",
+  "checked": "2026-12-01",
   "id": "https://orsted.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
