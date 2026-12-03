@@ -15,7 +15,7 @@
  },
  "ABN AMRO": {
   "ats": "generic",
-  "checked": "2026-11-18",
+  "checked": "2026-12-03",
   "id": "https://www.abnamro.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -256,13 +256,6 @@
   "checked": "2026-11-25",
   "id": "jobs.crh.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "Campari Group": {
-  "ats": "generic",
-  "checked": "2026-12-01",
-  "id": "https://www.camparigroup.com/en/careers",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Capgemini": {
@@ -519,7 +512,7 @@
  },
  "Fortum": {
   "ats": "successfactors",
-  "checked": "2026-11-18",
+  "checked": "2026-12-03",
   "id": "jobs.fortum.com",
   "note": "SuccessFactors career site",
   "ok": true
@@ -790,6 +783,20 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Maersk": {
+  "ats": "generic",
+  "checked": "2026-12-03",
+  "id": "https://www.maersk.com/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Mango": {
+  "ats": "generic",
+  "checked": "2026-12-03",
+  "id": "https://jobs.mango.com/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Mapfre": {
   "ats": "successfactors",
   "checked": "2026-11-25",
@@ -897,7 +904,7 @@
  },
  "ORLEN": {
   "ats": "generic",
-  "checked": "2026-11-17",
+  "checked": "2026-12-03",
   "id": "https://www.orlen.pl/en/career",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -946,7 +953,7 @@
  },
  "OutSystems": {
   "ats": "generic",
-  "checked": "2026-11-17",
+  "checked": "2026-12-03",
   "id": "https://www.outsystems.com/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1333,6 +1340,13 @@
   "ats": "generic",
   "checked": "2026-11-26",
   "id": "https://www.terna.it/en/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Tesco": {
+  "ats": "generic",
+  "checked": "2026-12-03",
+  "id": "https://www.tesco.com/careers/en-GB",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
