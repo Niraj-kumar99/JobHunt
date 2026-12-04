@@ -83,13 +83,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Allegro": {
-  "ats": "generic",
-  "checked": "2026-11-26",
-  "id": "https://jobs.allegro.eu/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Allianz": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -526,7 +519,7 @@
  },
  "Galp": {
   "ats": "successfactors",
-  "checked": "2026-11-19",
+  "checked": "2026-12-04",
   "id": "jobs.galp.com",
   "note": "SuccessFactors career site",
   "ok": true
@@ -1544,13 +1537,6 @@
   "checked": "2026-11-26",
   "id": "bunq",
   "note": "found on careers page",
-  "ok": true
- },
- "thyssenkrupp": {
-  "ats": "generic",
-  "checked": "2026-11-19",
-  "id": "https://www.thyssenkrupp.com/en/careers",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Ørsted": {
