@@ -83,6 +83,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Allegro": {
+  "ats": "generic",
+  "checked": "2026-12-05",
+  "id": "https://jobs.allegro.eu/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Allianz": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -143,6 +150,13 @@
   "ats": "generic",
   "checked": "2026-11-26",
   "id": "https://www.audi.com/en/careers-at-audidriven-by-tech-driven-by-people-17124",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Aviva": {
+  "ats": "generic",
+  "checked": "2026-12-05",
+  "id": "https://careers.aviva.co.uk/",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -587,13 +601,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Heineken": {
-  "ats": "generic",
-  "checked": "2026-11-26",
-  "id": "https://careers.theheinekencompany.com/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "HelloFresh": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -732,6 +739,13 @@
   "checked": "2026-11-26",
   "id": "https://careers.loreal.com/en",
   "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "LEGO Group": {
+  "ats": "workday",
+  "checked": "2026-12-05",
+  "id": "lego.wd103.myworkdayjobs.com|lego|LEGO_External",
+  "note": "found on careers page",
   "ok": true
  },
  "LPP": {
@@ -1182,6 +1196,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Santander": {
+  "ats": "workday",
+  "checked": "2026-12-05",
+  "id": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
+  "note": "found on careers page",
+  "ok": true
+ },
  "Satispay": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -1404,6 +1425,13 @@
   "checked": "2026-11-26",
   "id": "https://www.unicreditgroup.eu/en/careers.html",
   "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Unilever": {
+  "ats": "workday",
+  "checked": "2026-12-05",
+  "id": "unilever.wd3.myworkdayjobs.com|unilever|Unilever_Experienced_Professionals",
+  "note": "found on careers page",
   "ok": true
  },
  "Veriff": {
