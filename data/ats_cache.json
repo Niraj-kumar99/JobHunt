@@ -153,13 +153,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Aviva": {
-  "ats": "generic",
-  "checked": "2026-12-05",
-  "id": "https://careers.aviva.co.uk/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "BAE Systems": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -741,13 +734,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "LEGO Group": {
-  "ats": "workday",
-  "checked": "2026-12-05",
-  "id": "lego.wd103.myworkdayjobs.com|lego|LEGO_External",
-  "note": "found on careers page",
-  "ok": true
- },
  "LPP": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -1196,13 +1182,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Santander": {
-  "ats": "workday",
-  "checked": "2026-12-05",
-  "id": "santander.wd3.myworkdayjobs.com|santander|SantanderCareers",
-  "note": "found on careers page",
-  "ok": true
- },
  "Satispay": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -1427,13 +1406,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Unilever": {
-  "ats": "workday",
-  "checked": "2026-12-05",
-  "id": "unilever.wd3.myworkdayjobs.com|unilever|Unilever_Experienced_Professionals",
-  "note": "found on careers page",
-  "ok": true
- },
  "Veriff": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -1565,6 +1537,13 @@
   "checked": "2026-11-26",
   "id": "bunq",
   "note": "found on careers page",
+  "ok": true
+ },
+ "thyssenkrupp": {
+  "ats": "workday",
+  "checked": "2026-12-06",
+  "id": "thyssenkruppmaterialsna.wd12.myworkdayjobs.com|thyssenkruppmaterialsna|1",
+  "note": "found via job search page",
   "ok": true
  },
  "Ørsted": {
