@@ -461,6 +461,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Equinor": {
+  "ats": "workday",
+  "checked": "2026-12-07",
+  "id": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
+  "note": "found on careers page",
+  "ok": true
+ },
  "Erste Group": {
   "ats": "generic",
   "checked": "2026-11-26",
@@ -591,6 +598,13 @@
   "ats": "generic",
   "checked": "2026-11-26",
   "id": "https://www.handelsbanken.com/en/vacancies",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Heineken": {
+  "ats": "generic",
+  "checked": "2026-12-07",
+  "id": "https://careers.theheinekencompany.com/",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -937,13 +951,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Otto Group": {
-  "ats": "generic",
-  "checked": "2026-11-26",
-  "id": "https://www.ottogroup.com/en/careers/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "OutSystems": {
   "ats": "generic",
   "checked": "2026-12-03",
@@ -977,6 +984,13 @@
   "checked": "2026-11-26",
   "id": "https://www.partnersgroup.com/en/careers/welcome",
   "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Pernod Ricard": {
+  "ats": "workday",
+  "checked": "2026-12-07",
+  "id": "pernodricard.wd3.myworkdayjobs.com|pernodricard|pernod-ricard",
+  "note": "found on careers page",
   "ok": true
  },
  "Picnic": {
@@ -1268,7 +1282,7 @@
  },
  "Spotify": {
   "ats": "generic",
-  "checked": "2026-11-22",
+  "checked": "2026-12-07",
   "id": "https://www.lifeatspotify.com/jobs",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1394,7 +1408,7 @@
  },
  "Umicore": {
   "ats": "generic",
-  "checked": "2026-11-22",
+  "checked": "2026-12-07",
   "id": "https://www.umicore.com/en/careers/",
   "note": "no job platform detected; reading page directly",
   "ok": true
