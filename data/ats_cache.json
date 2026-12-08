@@ -1,7 +1,7 @@
 {
  "AB InBev": {
   "ats": "generic",
-  "checked": "2026-11-23",
+  "checked": "2026-12-08",
   "id": "https://www.ab-inbev.com/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -459,13 +459,6 @@
   "checked": "2026-11-26",
   "id": "https://www.eni.com/en-IT/careers.html",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Equinor": {
-  "ats": "workday",
-  "checked": "2026-12-07",
-  "id": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
-  "note": "found on careers page",
   "ok": true
  },
  "Erste Group": {
@@ -951,6 +944,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Otto Group": {
+  "ats": "generic",
+  "checked": "2026-12-08",
+  "id": "https://www.ottogroup.com/en/careers/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "OutSystems": {
   "ats": "generic",
   "checked": "2026-12-03",
@@ -984,13 +984,6 @@
   "checked": "2026-11-26",
   "id": "https://www.partnersgroup.com/en/careers/welcome",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Pernod Ricard": {
-  "ats": "workday",
-  "checked": "2026-12-07",
-  "id": "pernodricard.wd3.myworkdayjobs.com|pernodricard|pernod-ricard",
-  "note": "found on careers page",
   "ok": true
  },
  "Picnic": {
@@ -1368,13 +1361,6 @@
   "ats": "generic",
   "checked": "2026-11-26",
   "id": "https://www.tomtom.com/careers/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "TotalEnergies": {
-  "ats": "generic",
-  "checked": "2026-11-29",
-  "id": "https://totalenergies.com/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
