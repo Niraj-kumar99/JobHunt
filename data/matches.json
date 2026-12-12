@@ -1,5 +1,20 @@
 [
  {
+  "company": "Standard Chartered",
+  "date_is_first_seen": false,
+  "experience": "entry-level title",
+  "found_on": "2026-12-12",
+  "hq_country": "United Kingdom",
+  "key": "20eccdb951d3be28",
+  "location": "Kwun Tong, HK",
+  "notes": "location not stated",
+  "posted": "2026-12-12",
+  "sector": "Banking",
+  "source": "successfactors",
+  "title": "Assistant Project Manager, Project Delivery",
+  "url": "https://jobs.standardchartered.com/job/Kwun-Tong-Assistant-Project-Manager%2C-Project-Delivery/1377453657/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS"
+ },
+ {
   "company": "Volvo Group",
   "date_is_first_seen": false,
   "experience": "entry-level title",
@@ -148,35 +163,5 @@
   "source": "successfactors",
   "title": "Project Coordinator HU",
   "url": "https://www.jobs.atlascopcogroup.com/job/Gyor%2C-Trnavsk%C3%BD-kraj%2C-Nitransk%C3%BD-Project-Coordinator-HU-Othe/1366811533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS"
- },
- {
-  "company": "Bosch",
-  "date_is_first_seen": false,
-  "experience": "entry level",
-  "found_on": "2026-11-11",
-  "hq_country": "Germany",
-  "key": "686695b6aaf7ee87",
-  "location": "Renningen, BW, Germany",
-  "notes": "",
-  "posted": "2026-11-10",
-  "sector": "Industrial technology",
-  "source": "smartrecruiters",
-  "title": "Technical Product Owner - Robot Safety and Security (f/m/div.)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160881589-technical-product-owner-robot-safety-and-security-f-m-div-"
- },
- {
-  "company": "Bosch",
-  "date_is_first_seen": false,
-  "experience": "entry level",
-  "found_on": "2026-11-11",
-  "hq_country": "Germany",
-  "key": "78137d372125ba5f",
-  "location": "Renningen, BW, Germany",
-  "notes": "",
-  "posted": "2026-11-10",
-  "sector": "Industrial technology",
-  "source": "smartrecruiters",
-  "title": "Technical Product Owner - Robot-Factory Integration (f/m/div.)",
-  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160877424-technical-product-owner-robot-factory-integration-f-m-div-"
  }
 ]

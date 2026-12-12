@@ -174,13 +174,6 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
- "BP": {
-  "ats": "workday",
-  "checked": "2026-12-11",
-  "id": "bpinternational.wd3.myworkdayjobs.com|bpinternational|bpCareers",
-  "note": "found on careers page",
-  "ok": true
- },
  "BT Group": {
   "ats": "successfactors",
   "checked": "2026-12-11",
@@ -468,13 +461,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Equinor": {
-  "ats": "workday",
-  "checked": "2026-12-11",
-  "id": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
-  "note": "found on careers page",
-  "ok": true
- },
  "Erste Group": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -662,13 +648,6 @@
   "checked": "2026-12-11",
   "id": "https://www.infineon.com/careers",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Infobip": {
-  "ats": "workday",
-  "checked": "2026-12-11",
-  "id": "infobip.wd3.myworkdayjobs.com|infobip|InfobipCareers",
-  "note": "found on careers page",
   "ok": true
  },
  "Intercom": {
@@ -1021,13 +1000,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Porsche": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://jobs.porsche.com/index.php?ac=start",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Poste Italiane": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1110,13 +1082,6 @@
   "checked": "2026-12-11",
   "id": "https://www.renaultgroup.com/en/careers/",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Repsol": {
-  "ats": "workday",
-  "checked": "2026-12-11",
-  "id": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
-  "note": "found on careers page",
   "ok": true
  },
  "Rheinmetall": {
