@@ -14,13 +14,13 @@
  "002e209a5a7ebf47": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Program Manager, Engineering"
  },
  "003239d1355ff34b": {
   "company": "Nord Security",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Agentic Product Manager Â· Senior Â· Saily Saily Poland Remote Product"
  },
  "006a77ec09d79314": {
@@ -56,7 +56,7 @@
  "01613253016b95ce": {
   "company": "Bosch",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Business Analyst (w/m/div.)"
  },
  "01676711636d92e2": {
@@ -164,7 +164,7 @@
  "03d6e546e4109fa3": {
   "company": "Mistral AI",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Deployment"
  },
  "04206cf14bfa46c9": {
@@ -178,6 +178,12 @@
   "first_seen": "2026-10-12",
   "last_seen": "2026-10-19",
   "title": "Senior Product Manager, Live Ops & Monetization, Hay Day"
+ },
+ "043d28584ee73f9f": {
+  "company": "Sandvik",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "AI Tech Product Owner"
  },
  "0456c2ccb12fca6b": {
   "company": "Criteo",
@@ -308,13 +314,13 @@
  "064899c639cc1976": {
   "company": "Experian",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager"
  },
  "065c02113a8ae2ee": {
   "company": "Roche",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-11-15",
+  "last_seen": "2026-12-13",
   "title": "Senior Business Analyst - Quote Management (Commercial Systems Functional Lead)"
  },
  "068071f456563f0e": {
@@ -326,7 +332,7 @@
  "068c7beccf98579d": {
   "company": "Nord Security",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Owner Â· Mid-Senior Â· Quality of Service Â· NordVPN NordVPN Vilnius / Kaunas Hybrid Engineering"
  },
  "06d0b4596f2bce91": {
@@ -338,7 +344,7 @@
  "06e42c5348bde0fb": {
   "company": "Qonto",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Strategic Project Manager - Strategic Planning & Insights"
  },
  "0701a7d8afc55ed8": {
@@ -350,7 +356,7 @@
  "07201bb4075619fb": {
   "company": "adidas",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager - Accessories Football (m/f/d)"
  },
  "072b412b7749496a": {
@@ -362,7 +368,7 @@
  "0732388fb00b0927": {
   "company": "Intercom",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager (Growth)"
  },
  "07875f878ff1c0c4": {
@@ -440,7 +446,7 @@
  "098832422e82aacb": {
   "company": "Infobip",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Commercial Business Analyst Senior Specialist"
  },
  "09a89871dae2ddda": {
@@ -476,7 +482,7 @@
  "0b25028f22317372": {
   "company": "Puma",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Owner – Checkout"
  },
  "0b4bd8173822c26c": {
@@ -674,7 +680,7 @@
  "116da9cf5fb605f7": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Enterprise Controls"
  },
  "1193cf69d0e06bb2": {
@@ -782,7 +788,7 @@
  "13fb9e9c195036d8": {
   "company": "Nord Security",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager Â· Senior Â· Saily Saily Vilnius / Kaunas Hybrid Product"
  },
  "148e8a4e441a5aa2": {
@@ -800,7 +806,7 @@
  "14abe6265b11248b": {
   "company": "Bosch",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "[2WP] 二輪&パワースポーツ 営業 Project Manager Safety, Two Wheeler & powersports"
  },
  "14c06dc43503c411": {
@@ -818,8 +824,14 @@
  "153fed2a0078c519": {
   "company": "Monzo",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Staff Technical Program Manager, Operations"
+ },
+ "157c34ff314e283e": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Staff Product Manager, AI Product"
  },
  "15b8cf10fc5e9b24": {
   "company": "Arm",
@@ -920,7 +932,7 @@
  "19c66a1912ea51b7": {
   "company": "SAP",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "I started in tourism and became a product manager at SAP"
  },
  "19d61f3cde9be898": {
@@ -962,7 +974,7 @@
  "1a951ecf5fb1ef75": {
   "company": "Intercom",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Forward Deployed Product Manager "
  },
  "1acbd0cd9acd77c3": {
@@ -1046,7 +1058,7 @@
  "1d958d30369a2a43": {
   "company": "Yara",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager"
  },
  "1ddf749ae391f4eb": {
@@ -1166,7 +1178,7 @@
  "20eccdb951d3be28": {
   "company": "Standard Chartered",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Assistant Project Manager, Project Delivery"
  },
  "2108e868d928f8d4": {
@@ -1190,7 +1202,7 @@
  "21209133170db41d": {
   "company": "Roche",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-13",
   "title": "Project Manager"
  },
  "21a1704808ca1973": {
@@ -1292,7 +1304,7 @@
  "2427c72489ea9d2c": {
   "company": "Bosch",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": " Technical Project Manager"
  },
  "24574b823225c4fc": {
@@ -1348,6 +1360,12 @@
   "first_seen": "2026-10-12",
   "last_seen": "2026-11-09",
   "title": "Global Project Manager"
+ },
+ "2578861c0344cf34": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)"
  },
  "25deebeaa825c50a": {
   "company": "LEGO Group",
@@ -1448,7 +1466,7 @@
  "280f3659b097c1a9": {
   "company": "Bosch",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Lead MAE projekt koordinátor | Lead MAE project coordinator"
  },
  "2813d4f5d2b11b37": {
@@ -1508,7 +1526,7 @@
  "2952ca23b44275c7": {
   "company": "Roche",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-13",
   "title": "Senior Program Manager, Enterprise Strategy & Business Operations"
  },
  "2955570744c42c34": {
@@ -1550,7 +1568,7 @@
  "2b5683386653eed9": {
   "company": "Bosch",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Calibration Project Manager - Diesel Systems for NCR"
  },
  "2be6317f631899eb": {
@@ -1664,7 +1682,7 @@
  "2f1ce0a7b61d72d5": {
   "company": "Infobip",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager (Product Monetization)"
  },
  "2f208f2986c6f359": {
@@ -1682,7 +1700,7 @@
  "30026123e245969e": {
   "company": "Fortum",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project Manager, Electrification"
  },
  "30696091a345c148": {
@@ -2036,13 +2054,13 @@
  "37e84cca32c2694b": {
   "company": "Bosch",
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "SENIOR PRODUCT OWNER (35744)"
  },
  "384af17b9790f9e4": {
   "company": "Volvo Group",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Product Manager - Medium Crawler Excavators"
  },
  "3856a04656810f7e": {
@@ -2054,7 +2072,7 @@
  "3868fe03e24027da": {
   "company": "Intercom",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Staff Product Manager (Customer Agent Team)"
  },
  "386b223b8a6bf47f": {
@@ -2090,7 +2108,7 @@
  "39266a7f59315088": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Program Manager, Science Operations, Code"
  },
  "3936beb651afec0e": {
@@ -2138,7 +2156,7 @@
  "3a814c9386a3c9d0": {
   "company": "Bosch",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Commercial Project Manager (Senior Project Controller)  "
  },
  "3a83fac56105a080": {
@@ -2168,7 +2186,7 @@
  "3b236209234c9776": {
   "company": "Qonto",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Staff Product Manager - Accounting Europe - German speaking 🇩🇪"
  },
  "3b52ff687f4d575a": {
@@ -2198,13 +2216,13 @@
  "3b9a4a1755715795": {
   "company": "Lovable",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager (Security) Product • Stockholm • Full-time"
  },
  "3bbdca2c001b4d40": {
   "company": "Bosch",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Project Manager –  Advanced Driver Assistance Systems (ADAS) Platform"
  },
  "3c87abf235ac30de": {
@@ -2312,7 +2330,7 @@
  "4104e929dfeec0c5": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Workplace Project Manager - Paris"
  },
  "411445757c40da37": {
@@ -2338,6 +2356,12 @@
   "first_seen": "2026-11-12",
   "last_seen": "2026-11-12",
   "title": "Senior SAP Project Manager"
+ },
+ "414eac0efb44492f": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Manager – RIS Roche Diagnostics"
  },
  "41a2a95af046339c": {
   "company": "Wolters Kluwer",
@@ -2408,7 +2432,7 @@
  "43e9e4bb23c78f95": {
   "company": "Intercom",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Forward Deployed Product Manager "
  },
  "43f659f3b248f14f": {
@@ -2446,6 +2470,12 @@
   "first_seen": "2026-11-06",
   "last_seen": "2026-11-09",
   "title": "Digital Product Owner - Kinaxis Maestro"
+ },
+ "451a294aedd0ec69": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Manager - Molecular & Pathology Lab"
  },
  "451b23c21c690087": {
   "company": "CRH",
@@ -2576,7 +2606,7 @@
  "4838d9f956e976e2": {
   "company": "Volvo Group",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Project Manager Purchasing"
  },
  "486959d637c45b0a": {
@@ -2618,7 +2648,7 @@
  "49a189bec1a738bd": {
   "company": "Zurich Insurance Group",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-11-16",
+  "last_seen": "2026-12-13",
   "title": "Product Owner, Commercial Lines Auto"
  },
  "49c5fb0b44b1f4a7": {
@@ -2650,6 +2680,12 @@
   "first_seen": "2026-11-07",
   "last_seen": "2026-12-06",
   "title": "VIE - Electrification Project Coordinator"
+ },
+ "4a7c3a1ce73b8814": {
+  "company": "Bosch",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "HW Project Manager for Comfort actuators"
  },
  "4a95ba4f3dab2aae": {
   "company": "Schindler",
@@ -2690,7 +2726,7 @@
  "4bb48ecf6d62c860": {
   "company": "Puma",
   "first_seen": "2026-10-21",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Senior Creative Project Manager"
  },
  "4bcfe4966b0d32e3": {
@@ -2804,7 +2840,7 @@
  "4dc23c353bacd3b5": {
   "company": "Indra",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project Manager - Space Programs"
  },
  "4e09941e6563120f": {
@@ -2824,6 +2860,12 @@
   "first_seen": "2026-10-12",
   "last_seen": "2026-11-10",
   "title": "Senior Product Manager, Electrophysiology (Cambridge, MA)"
+ },
+ "4ecedb410f8f10e2": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "IT Business Analyst - Pharma Medicines TechOps"
  },
  "4f10cad27f82eace": {
   "company": "Wolters Kluwer",
@@ -2873,10 +2915,16 @@
   "last_seen": "2026-11-22",
   "title": "Project Coordinator – Civil"
  },
+ "5013002486e9dd73": {
+  "company": "Sandvik",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Global Digital Services Product Manager"
+ },
  "50248cf59d7e4621": {
   "company": "thyssenkrupp",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Process Engineer Project Manager"
  },
  "505e828b3b1d43b7": {
@@ -3038,7 +3086,7 @@
  "52ff69471da43e86": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Studio"
  },
  "530e0381a3d853ec": {
@@ -3046,6 +3094,12 @@
   "first_seen": "2026-10-12",
   "last_seen": "2026-11-10",
   "title": "Product Manager - 2D / 3D / E&I (Aveva UE)"
+ },
+ "5320d3f74bbadb07": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Owner - RDT Data Platforms"
  },
  "53293bc50e178330": {
   "company": "Barclays",
@@ -3116,7 +3170,7 @@
  "547d363df099468f": {
   "company": "thyssenkrupp",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager - Aluminum Plate"
  },
  "54fd805fc3aa7ef2": {
@@ -3134,7 +3188,7 @@
  "55223552a1cca12c": {
   "company": "DHL Group",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project Manager Jobs"
  },
  "5559cd374931a772": {
@@ -3146,7 +3200,7 @@
  "558fa13c7b3abb6b": {
   "company": "ZF Friedrichshafen",
   "first_seen": "2026-10-15",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project manager - Test Systems"
  },
  "56b7de08f2727f9c": {
@@ -3170,7 +3224,7 @@
  "56f657afe35f5293": {
   "company": "Bosch",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Regional Product Manager – Residential Air Conditioning, Hot Water and Well Being products"
  },
  "5724ae3b89f507f6": {
@@ -3488,7 +3542,7 @@
  "5f50045c57942f3d": {
   "company": "Mistral AI",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Adoption Program Manager"
  },
  "5f6c80105510609e": {
@@ -3524,7 +3578,7 @@
  "60a1cf157a03dde4": {
   "company": "thyssenkrupp",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Enterprise Product Manager - Industrial Optimization & Analytics"
  },
  "60dd3a4030596d0f": {
@@ -3572,7 +3626,7 @@
  "61778859d4825d84": {
   "company": "Puma",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Finance Project Manager Process Automation"
  },
  "61b73ec8dca8b651": {
@@ -3638,7 +3692,7 @@
  "635ded8f883b07c3": {
   "company": "Volvo Group",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Product Manager - Articulated Haulers"
  },
  "63b3a32dcf10f498": {
@@ -3656,7 +3710,7 @@
  "63d1f5296e35f08f": {
   "company": "Sandvik",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-13",
   "title": "Deputy Project Manager"
  },
  "63e7e3049f710402": {
@@ -3734,7 +3788,7 @@
  "659e319d78e88ae1": {
   "company": "Wärtsilä",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Software Business Analyst"
  },
  "660f85d6ebbb0684": {
@@ -3770,7 +3824,7 @@
  "6698510bda9bda8c": {
   "company": "Mollie",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager II - Growth"
  },
  "66a7fd802ddbbeae": {
@@ -3782,7 +3836,7 @@
  "66b615d7685fd84a": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Program Manager, HPC"
  },
  "66b6db041b7c9f91": {
@@ -3842,7 +3896,7 @@
  "67a05c8edc064fdb": {
   "company": "Mistral AI",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Agentic Safety"
  },
  "67cdf5636b621df8": {
@@ -3890,7 +3944,7 @@
  "68ab3875f57d7211": {
   "company": "Volvo Group",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Chief Project Manager (m/f/d)"
  },
  "68b5f6d1255608d9": {
@@ -3959,10 +4013,16 @@
   "last_seen": "2026-11-19",
   "title": "PROJECT MANAGER"
  },
+ "6af7df81cbc03346": {
+  "company": "Puma",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Owner Product Discovery"
+ },
  "6b1250dd692ba44b": {
   "company": "Mistral AI",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Program Manager, Data Center Delivery"
  },
  "6b441db23e81c7e4": {
@@ -3974,13 +4034,13 @@
  "6b4719e9ffc09c72": {
   "company": "Ocado Group",
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Principal Product Manager"
  },
  "6b60a2fb4f65ed62": {
   "company": "Intercom",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Forward Deployed Product Manager "
  },
  "6b622012a706582a": {
@@ -4028,7 +4088,7 @@
  "6c3664a27ae665b4": {
   "company": "Lovable",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager (Agents) Product • Stockholm • Full-time"
  },
  "6c6927320eb0f8b2": {
@@ -4067,6 +4127,12 @@
   "last_seen": "2026-11-15",
   "title": "Program Manager  Operazioni di Controllo in Orbita"
  },
+ "6cfdb5696001d85b": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Business Analyst - CRM - RDT Pharma Medicines"
+ },
  "6cfed0659fe98602": {
   "company": "Zurich Insurance Group",
   "first_seen": "2026-10-25",
@@ -4088,7 +4154,7 @@
  "6d356e0c6166083d": {
   "company": "Puma",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-05",
+  "last_seen": "2026-12-13",
   "title": "Business Analyst Global E-Commerce Technology"
  },
  "6d51c961e81b288f": {
@@ -4100,13 +4166,13 @@
  "6da98fffabe75826": {
   "company": "N26",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Banking Complaints Project Manager"
  },
  "6db2c9e4c7a5e398": {
   "company": "Nord Security",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Marketing Project Manager Â· Mid-Senior Â· Coveron Coveron Vilnius Hybrid Product"
  },
  "6dc5c3793d216af8": {
@@ -4157,6 +4223,12 @@
   "last_seen": "2026-10-12",
   "title": "SW Product Manager"
  },
+ "6f1236d82e23606a": {
+  "company": "CRH",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Senior Business Analyst - MS Dynamics"
+ },
  "6f3a6cc0c1e29e0a": {
   "company": "Roche",
   "first_seen": "2026-11-12",
@@ -4180,6 +4252,12 @@
   "first_seen": "2026-11-04",
   "last_seen": "2026-12-03",
   "title": "Senior Business Analyst"
+ },
+ "6fb2a6bd35df5b6a": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Manager Near Patient Care solutions"
  },
  "7026eac7813373f5": {
   "company": "Santander",
@@ -4250,7 +4328,7 @@
  "722188923800deef": {
   "company": "Nord Security",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Agentic Product Manager Â· Senior Â· Saily Saily Vilnius / Kaunas Hybrid Product"
  },
  "7303dc824631d1c6": {
@@ -4322,13 +4400,13 @@
  "75937ef754f38946": {
   "company": "Roche",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-11-15",
+  "last_seen": "2026-12-13",
   "title": "Business Analyst - ERP Operations"
  },
  "759d7072474425e6": {
   "company": "Puma",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Executive Assistant & Project Manager - Global Operations India"
  },
  "75a2d033d0e38fde": {
@@ -4340,7 +4418,7 @@
  "75cf029bee887119": {
   "company": "Intercom",
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Forward Deployed Product Manager (Dublin)"
  },
  "75d4914511a0c1dd": {
@@ -4358,7 +4436,7 @@
  "764052bd18ae6d05": {
   "company": "Intercom",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Staff AI Product Manager"
  },
  "7652f52439626e99": {
@@ -4526,7 +4604,7 @@
  "7af23fe0e444e582": {
   "company": "Lovable",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager (Identity & Access Management) Product • Stockholm • Full-time"
  },
  "7afb49f518aa5acf": {
@@ -4550,13 +4628,13 @@
  "7b7ef181f34be36b": {
   "company": "Roche",
   "first_seen": "2026-11-29",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-13",
   "title": "Instrument Common Assets - Senior Software Product Owner"
  },
  "7b8313414f75a58a": {
   "company": "Bosch",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Customer Project Manager/客户项目经理_ITK"
  },
  "7ba784aa526ec839": {
@@ -4574,7 +4652,7 @@
  "7bd9d796402ac935": {
   "company": "Intercom",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager (Customer Agent Team) Berlin"
  },
  "7bed3a0df4ebc6cf": {
@@ -4610,13 +4688,13 @@
  "7cecb4c7662c60f7": {
   "company": "Puma",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Product Owner Marketing Solutions"
  },
  "7d320846728bee5a": {
   "company": "bunq",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Owner - Reporting"
  },
  "7d824db9fd69fb7a": {
@@ -4871,6 +4949,12 @@
   "last_seen": "2026-10-27",
   "title": "Project Manager"
  },
+ "8666619072aa6c5e": {
+  "company": "Puma",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Owner Digital Wholesale"
+ },
  "866bf126d1bda17c": {
   "company": "Alstom",
   "first_seen": "2026-10-31",
@@ -4918,6 +5002,12 @@
   "first_seen": "2026-10-12",
   "last_seen": "2026-11-15",
   "title": "Business Analyst"
+ },
+ "87ab04a9fcea3b89": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Senior Project Manager – Strategy & Operations Legal & Compliance"
  },
  "87d62e8d9a2a4449": {
   "company": "Roche",
@@ -4988,7 +5078,7 @@
  "89490652ece83904": {
   "company": "Supercell",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Trust & Safety"
  },
  "896a8a2808ecb9fb": {
@@ -5000,7 +5090,7 @@
  "89c414c180b27170": {
   "company": "Schindler",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Associate Project Manager - New Installation"
  },
  "8a24bc45f2f726d6": {
@@ -5102,7 +5192,7 @@
  "8c3b10e94d321785": {
   "company": "Volvo Group",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-11-17",
+  "last_seen": "2026-12-13",
   "title": "Digital Product Owner - SAP Sales"
  },
  "8c55b1dd4192a20e": {
@@ -5186,7 +5276,7 @@
  "8f076fc96c249f63": {
   "company": "Intercom",
   "first_seen": "2026-10-17",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager (Service Agent Team) "
  },
  "8f26f5fd9a416866": {
@@ -5198,7 +5288,7 @@
  "8fd28c6685162dc0": {
   "company": "Experian",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Project Manager Lead"
  },
  "900ecd7a78f8e435": {
@@ -5231,6 +5321,12 @@
   "last_seen": "2026-11-03",
   "title": "Technical Product Owner"
  },
+ "91145626e0496138": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Digital Experience Project Manager, Email & Mobile"
+ },
  "91181aa2382bcae2": {
   "company": "Vestas",
   "first_seen": "2026-12-08",
@@ -5246,13 +5342,13 @@
  "913a2f85de719837": {
   "company": "Mistral AI",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "IT Techical Program Manager"
  },
  "9196b076595c5b7f": {
   "company": "Qonto",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Staff Product Manager - Fincrime"
  },
  "91a151c5c021d999": {
@@ -5270,7 +5366,7 @@
  "91c687f4a2235ea6": {
   "company": "Bosch",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Associate project Manager"
  },
  "91e50c2f90fedecb": {
@@ -5296,6 +5392,12 @@
   "first_seen": "2026-11-18",
   "last_seen": "2026-11-19",
   "title": "Experienced Project Manager"
+ },
+ "9334080c19fda738": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Business Analyst"
  },
  "938028c6b198ef73": {
   "company": "BASF",
@@ -5363,6 +5465,12 @@
   "last_seen": "2026-11-21",
   "title": "Media Measurement Senior Product Owner"
  },
+ "947c3fb3928a403f": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Principal Business Analyst - TechOps Medical Devices"
+ },
  "94c1eaa41b22480d": {
   "company": "Volvo Group",
   "first_seen": "2026-11-30",
@@ -5390,7 +5498,7 @@
  "95760a1f498215a5": {
   "company": "Nord Security",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Owner Â· Mid-Senior Â· NordVPN Browser Extension NordVPN Vilnius / Kaunas Hybrid Product"
  },
  "95aed5822776be1a": {
@@ -5414,7 +5522,7 @@
  "961f9a2e64988087": {
   "company": "Bosch",
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager- Compact Hydraulics"
  },
  "9644c344c15fba22": {
@@ -5426,7 +5534,7 @@
  "96464afcee7c6be7": {
   "company": "Mistral AI",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager - Storage"
  },
  "96499e0966e19558": {
@@ -5504,7 +5612,7 @@
  "97b247e2159d7f3b": {
   "company": "Bosch",
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "SENIOR IT BUSINESS ANALYST (36825)"
  },
  "97b4e656f2c6b475": {
@@ -5720,7 +5828,7 @@
  "9c6c6f38b644fe03": {
   "company": "Supercell",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Principal Product Manager, Live Ops & Monetization, Hay Day"
  },
  "9c6cfbb0055c1ea7": {
@@ -5780,7 +5888,7 @@
  "9da6b13ff9f34503": {
   "company": "Octopus Energy",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager"
  },
  "9dba88d914f3d0a7": {
@@ -5822,7 +5930,7 @@
  "9ee95cfdb9c5f0ea": {
   "company": "Siemens Energy",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "A65/A45 Product Owner"
  },
  "9ef2ab3610e84e71": {
@@ -5954,7 +6062,7 @@
  "a3096d00ec1d209d": {
   "company": "Lovable",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager (Build Experience) Product • Stockholm • Full-time"
  },
  "a3232c479c97057f": {
@@ -6104,7 +6212,7 @@
  "a768ab6f23cc6dc2": {
   "company": "Siemens Energy",
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07",
+  "last_seen": "2026-12-13",
   "title": "Business Analyst PLM"
  },
  "a7a246fbd4fccffb": {
@@ -6266,7 +6374,7 @@
  "acb26ba1ecb2d5ac": {
   "company": "Carlsberg",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project Coordinator 6 Month FTC"
  },
  "acb6dd39204a3f5e": {
@@ -6335,6 +6443,12 @@
   "last_seen": "2026-11-02",
   "title": "Content Finance Data Business Analyst - 12 month FTC"
  },
+ "ae91fa8340025e32": {
+  "company": "Sandvik",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Project Coordinator"
+ },
  "ae97514bba8177a4": {
   "company": "Zurich Insurance Group",
   "first_seen": "2026-10-18",
@@ -6356,7 +6470,7 @@
  "b0c750d5651a4c68": {
   "company": "Bosch",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Associate Project Manager"
  },
  "b0ce26736b62f5bf": {
@@ -6476,7 +6590,7 @@
  "b37c97fa4ee10332": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Lead Product Manager, Inference"
  },
  "b39f82fa171462a8": {
@@ -6536,7 +6650,7 @@
  "b5932d3519658d32": {
   "company": "Mistral AI",
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Cloud/Inference"
  },
  "b5b8fdcf30c16aba": {
@@ -6590,7 +6704,7 @@
  "b72c372fecfd3c2e": {
   "company": "ZF Friedrichshafen",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, BL CV AP"
  },
  "b7ecc2d009739ada": {
@@ -6610,6 +6724,12 @@
   "first_seen": "2026-11-26",
   "last_seen": "2026-11-26",
   "title": "Global Product Manager - Continuous Rotation"
+ },
+ "b88a340efb17fd76": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Manager & Initiative Lead Quality"
  },
  "b88c52ae31b7c76c": {
   "company": "Indra",
@@ -6664,6 +6784,12 @@
   "first_seen": "2026-10-13",
   "last_seen": "2026-10-13",
   "title": "Senior Project Manager (Strategic Programs)"
+ },
+ "ba1fa22fc1fe9281": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Internship in the Cardiometabolic International Business Team - Core Lab (as of 1st March 2026 for 12 months in Rotkreuz"
  },
  "bae46e25c6d30d51": {
   "company": "Schindler",
@@ -6776,7 +6902,7 @@
  "be446d19bdb1a28d": {
   "company": "Mistral AI",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Program Manager, Cloud"
  },
  "be54f195615cd18c": {
@@ -6794,13 +6920,13 @@
  "beb18da146912509": {
   "company": "Supercell",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Principal Product Manager, LiveOps & Monetization, Clash Royale"
  },
  "bee3ded209e135c4": {
   "company": "argenx",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-13",
   "title": "Digital Technology Product Owner, Medical Affairs"
  },
  "bf41b00a7b18599b": {
@@ -6854,7 +6980,7 @@
  "c0ba3d4806ec7d1b": {
   "company": "Intercom",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Staff AI Product Manager"
  },
  "c0bfa0dcb1d02bc3": {
@@ -6872,7 +6998,7 @@
  "c0f09047701bf675": {
   "company": "Bosch",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "SPjM -Sub Project manager for Automotive Software Project"
  },
  "c1112e62cab01489": {
@@ -6956,7 +7082,7 @@
  "c34d41558e9131cf": {
   "company": "Nord Security",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager Â· Senior Â· NordVPN NordVPN Vilnius / Kaunas Hybrid NordVPN"
  },
  "c447bf6e3167b5ff": {
@@ -6974,7 +7100,7 @@
  "c49627b042d676fa": {
   "company": "Schindler",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project Manager - Service and Repair (Morristown (North Jersey), NJ, US)"
  },
  "c51a3600156b85b5": {
@@ -7040,7 +7166,7 @@
  "c682b5d7a42f91b5": {
   "company": "Intercom",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Forward Deployed Product Manager "
  },
  "c69b6a70285bf6e2": {
@@ -7118,7 +7244,7 @@
  "c8acd8ba812bbc9b": {
   "company": "Danske Bank",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "11 dec 2026 | LT Business Analyst in Core Payment Platform Tribe – Data Cluster"
  },
  "c8d6bfb313e20999": {
@@ -7154,7 +7280,7 @@
  "c9711f16c52e11c2": {
   "company": "Yara",
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Owner"
  },
  "c974db9a33c60bf9": {
@@ -7220,7 +7346,7 @@
  "cb8ff348d95dd1c6": {
   "company": "Skeleton Technologies",
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Real Estate Project Manager"
  },
  "cbb4228828656684": {
@@ -7328,13 +7454,13 @@
  "ce79054d13e5fd48": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Context"
  },
  "ceb2497263ee43ab": {
   "company": "Mapfre",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Product Manager II"
  },
  "cee406aa99f973bd": {
@@ -7346,7 +7472,7 @@
  "cefd743f6a5d5c29": {
   "company": "Intercom",
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager (Growth)"
  },
  "cf10c66532644329": {
@@ -7394,7 +7520,7 @@
  "cfc42bc32de977a9": {
   "company": "Puma",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Owner – Customer Service Technology"
  },
  "cfcaf6ec4612a3ff": {
@@ -7412,7 +7538,7 @@
  "cffdd081c4c2ef72": {
   "company": "Mapfre",
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Technical Product Manager III"
  },
  "d00261b69801d3ba": {
@@ -7424,7 +7550,7 @@
  "d008de74cf0d1e43": {
   "company": "N26",
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Complaints Project Manager - Fluent German"
  },
  "d01e0ef81d3f4f4e": {
@@ -7436,7 +7562,7 @@
  "d0b0e3dc86de1530": {
   "company": "bunq",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Owner - Credit"
  },
  "d0cb75a0865c5827": {
@@ -7520,7 +7646,7 @@
  "d2edebd4fed4b868": {
   "company": "Volvo Group",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Digital Product Manager - Marketing, Communications, Competence Development & Public Channels"
  },
  "d2f2009a35b78dc4": {
@@ -7661,11 +7787,29 @@
   "last_seen": "2026-10-29",
   "title": "Intern: Product Manager - Projects (Spring 2027)"
  },
+ "d5e2ed67367859d5": {
+  "company": "Bosch",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Technical project manager (Spm-E) (MS/ENG-HWP3-XC)"
+ },
  "d6144794dee38800": {
   "company": "argenx",
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Digital Technology Product Owner, US Market Access"
+ },
+ "d617d3372de18399": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Senior IT Business Analyst"
+ },
+ "d686236739bc55ff": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Manager, Core Lab, NWAN"
  },
  "d6939eaf5dc31bdb": {
   "company": "Booking.com",
@@ -7760,7 +7904,7 @@
  "d8f7c2efa7b04da2": {
   "company": "Mapfre",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-11-24",
+  "last_seen": "2026-12-13",
   "title": "Data & AI Business Analyst"
  },
  "d90bb7e8e882acb0": {
@@ -7796,13 +7940,13 @@
  "d9d33ead09004e4f": {
   "company": "Monzo",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Technical Program Manager"
  },
  "d9e56ed9884e637f": {
   "company": "Octopus Energy",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Stage Project manager Flexibilité - Data & Analytics H/F"
  },
  "da54b3da1fbedb63": {
@@ -7820,13 +7964,13 @@
  "da8d62a8a3c64b57": {
   "company": "thyssenkrupp",
   "first_seen": "2026-10-27",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Director, Product Manager Plastics"
  },
  "da93c146263d1944": {
   "company": "Feedzai",
   "first_seen": "2026-10-18",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Portugal Advanced Product Manager - Digital Trust"
  },
  "dab101b021ede9d6": {
@@ -7870,6 +8014,12 @@
   "first_seen": "2026-10-16",
   "last_seen": "2026-10-16",
   "title": "Product Manager Especialista"
+ },
+ "dbb16409bc124248": {
+  "company": "Sandvik",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Business Analyst"
  },
  "dbffd4b9c115aaa7": {
   "company": "Bosch",
@@ -7922,7 +8072,7 @@
  "dce7c676c77d8a68": {
   "company": "Mistral AI",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager, Vibe"
  },
  "dcf5fd3e93911805": {
@@ -8012,7 +8162,7 @@
  "e06787b6eca4cc2e": {
   "company": "Heineken",
   "first_seen": "2026-10-22",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Stage - Project Analyst - Data & AI H/F - Rueil-Malmaison (92)"
  },
  "e07bb10ee7e7628d": {
@@ -8060,7 +8210,7 @@
  "e19f4e3310ca3393": {
   "company": "Delivery Hero",
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Retail Project Manager - Global Partnerships"
  },
  "e1b6b877b718899e": {
@@ -8201,6 +8351,12 @@
   "last_seen": "2026-11-24",
   "title": "Product Owner - Improvement Squad"
  },
+ "e5525655fb78a903": {
+  "company": "Sandvik",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "Product Manager (m/w/d) – Verzahnungstechnologie und Software - befristet für ein Jahr"
+ },
  "e559bbf9fcb75e95": {
   "company": "Barclays",
   "first_seen": "2026-10-17",
@@ -8252,7 +8408,7 @@
  "e7b09b3c8804b48d": {
   "company": "Munich Re",
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Business Analyst"
  },
  "e7d6b2b31861170d": {
@@ -8348,7 +8504,7 @@
  "ea7913d11d409fd9": {
   "company": "Sandvik",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-12-03",
+  "last_seen": "2026-12-13",
   "title": "Менеджер проекта \"Оркен\"/Project manager Orken"
  },
  "ea7d9c4cbc51c9f6": {
@@ -8362,6 +8518,12 @@
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-06",
   "title": "Senior Product Manager - AML Investigator Experience"
+ },
+ "ead67c49248cae74": {
+  "company": "Roche",
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13",
+  "title": "IT Business Analyst - RDT Pharma R&D"
  },
  "ead8c52c1af5f961": {
   "company": "Bosch",
@@ -8450,7 +8612,7 @@
  "eca7243c2e1b4af0": {
   "company": "Intercom",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Program Manager"
  },
  "ed22a65d2ce6de7e": {
@@ -8468,7 +8630,7 @@
  "ed606f989db758bf": {
   "company": "Puma",
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Project Manager"
  },
  "ed68a6e557f7b8fc": {
@@ -8558,7 +8720,7 @@
  "f0803c40d62f8990": {
   "company": "Ocado Group",
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Senior Product Manager - Retrieval"
  },
  "f08e5cc6d71e82b5": {
@@ -8642,7 +8804,7 @@
  "f34e39b2710147c5": {
   "company": "argenx",
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11",
+  "last_seen": "2026-12-13",
   "title": "Drug Development Project Manager"
  },
  "f376ea654678a70b": {
@@ -8660,7 +8822,7 @@
  "f3a22ee2fd832028": {
   "company": "Bosch",
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Project Manager for Product Development - Heating Systems (f/m/div.)"
  },
  "f3cffbe89acaea3c": {
@@ -8696,7 +8858,7 @@
  "f42fa6bc4a2e3b0a": {
   "company": "Nord Security",
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager Â· Senior Â· Saily Saily Warsaw Hybrid Product"
  },
  "f435456702adf2a6": {
@@ -8720,7 +8882,7 @@
  "f4b9acdc6d148c06": {
   "company": "Roche",
   "first_seen": "2026-10-12",
-  "last_seen": "2026-11-15",
+  "last_seen": "2026-12-13",
   "title": "Automation Business Analyst"
  },
  "f4c3bc147cdea4a6": {
@@ -8816,7 +8978,7 @@
  "f713216bd0c7cd4d": {
   "company": "Qonto",
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Finance Transformation Project Manager"
  },
  "f7b1bf59ea23f41b": {
@@ -8858,7 +9020,7 @@
  "f87c3c16171697c4": {
   "company": "Vonovia",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Business Analyst Reporting & Planung (m/w/d)"
  },
  "f8c9dd8dcb42860a": {
@@ -8954,7 +9116,7 @@
  "fb15776c7b619ae8": {
   "company": "Octopus Energy",
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Product Manager"
  },
  "fb85ff93e14405d2": {
@@ -8966,7 +9128,7 @@
  "fbeff8a95a48ffc3": {
   "company": "ZF Friedrichshafen",
   "first_seen": "2026-10-16",
-  "last_seen": "2026-11-20",
+  "last_seen": "2026-12-13",
   "title": "Engineering Project Manager"
  },
  "fbf2ad17ef5eaa01": {
@@ -9014,7 +9176,7 @@
  "fd980cf0715cd26e": {
   "company": "thyssenkrupp",
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Digital Transformation Project Manager"
  },
  "fdd958cec430297c": {
@@ -9080,7 +9242,7 @@
  "ff47edd8572dc29f": {
   "company": "BBC",
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-12",
+  "last_seen": "2026-12-13",
   "title": "Programme Manager"
  },
  "ff7876733ae66a25": {

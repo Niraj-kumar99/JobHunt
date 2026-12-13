@@ -755,13 +755,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Legrand": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.legrand.com/en/working-at-legrand",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Lidl": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1000,6 +993,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Porsche": {
+  "ats": "generic",
+  "checked": "2026-12-13",
+  "id": "https://jobs.porsche.com/index.php?ac=start",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Poste Italiane": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1084,6 +1084,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Repsol": {
+  "ats": "workday",
+  "checked": "2026-12-13",
+  "id": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
+  "note": "found on careers page",
+  "ok": true
+ },
  "Rheinmetall": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1103,6 +1110,13 @@
   "checked": "2026-12-11",
   "id": "https://www.riotinto.com/careers",
   "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Roche": {
+  "ats": "workday",
+  "checked": "2026-12-13",
+  "id": "roche.wd3.myworkdayjobs.com|roche|roche-ext",
+  "note": "found via job search page",
   "ok": true
  },
  "Rohlik Group": {
@@ -1166,6 +1180,13 @@
   "checked": "2026-12-11",
   "id": "https://www.sainsburys.jobs/",
   "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Sandvik": {
+  "ats": "workday",
+  "checked": "2026-12-13",
+  "id": "sandvik.wd3.myworkdayjobs.com|sandvik|sandvik-jobs",
+  "note": "found on careers page",
   "ok": true
  },
  "Sanofi": {
@@ -1516,6 +1537,13 @@
   "checked": "2026-12-11",
   "id": "https://careers.airbaltic.com/en",
   "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "argenx": {
+  "ats": "workday",
+  "checked": "2026-12-13",
+  "id": "argenx.wd3.myworkdayjobs.com|argenx|External_Careers",
+  "note": "found on careers page",
   "ok": true
  },
  "bunq": {
