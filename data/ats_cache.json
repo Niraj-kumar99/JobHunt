@@ -13,13 +13,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "ABN AMRO": {
-  "ats": "generic",
-  "checked": "2026-12-03",
-  "id": "https://www.abnamro.com/en/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "ASM International": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -223,13 +216,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Booksy": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://booksy.com/en-us/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-11",
@@ -258,6 +244,13 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
+ "Campari Group": {
+  "ats": "generic",
+  "checked": "2026-12-14",
+  "id": "https://www.camparigroup.com/en/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Capgemini": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -279,13 +272,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Coca-Cola HBC": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.coca-colahellenic.com/en/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Collibra": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -300,13 +286,6 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
- "Compass Group": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.compass-group.com/en/careers.html",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Continental": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -318,13 +297,6 @@
   "ats": "generic",
   "checked": "2026-12-11",
   "id": "https://careers.dhl.com/amer/en",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "DNB": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.dnb.no/en/about-us/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -452,13 +424,6 @@
   "checked": "2026-12-11",
   "id": "jobs.engie.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "Eni": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.eni.com/en-IT/careers.html",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Erste Group": {
@@ -685,13 +650,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Kering": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.kering.com/en/talent/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Kerry Group": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -748,10 +706,10 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "LVMH": {
+ "Legrand": {
   "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.lvmh.com/join-us",
+  "checked": "2026-12-14",
+  "id": "https://www.legrand.com/en/working-at-legrand",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -776,20 +734,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Maersk": {
-  "ats": "generic",
-  "checked": "2026-12-03",
-  "id": "https://www.maersk.com/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Mango": {
-  "ats": "generic",
-  "checked": "2026-12-03",
-  "id": "https://jobs.mango.com/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Mapfre": {
   "ats": "successfactors",
   "checked": "2026-12-10",
@@ -801,13 +745,6 @@
   "ats": "generic",
   "checked": "2026-12-11",
   "id": "https://jobs.marksandspencer.com/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Mercedes-Benz Group": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://group.mercedes-benz.com/careers/",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -858,13 +795,6 @@
   "checked": "2026-12-11",
   "id": "jobs.neste.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "Nokia": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.nokia.com/careers/",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Nord Security": {
@@ -1084,13 +1014,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Repsol": {
-  "ats": "workday",
-  "checked": "2026-12-13",
-  "id": "repsol.wd3.myworkdayjobs.com|repsol|Repsol",
-  "note": "found on careers page",
-  "ok": true
- },
  "Rheinmetall": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1128,7 +1051,7 @@
  },
  "Rolls-Royce": {
   "ats": "generic",
-  "checked": "2026-11-29",
+  "checked": "2026-12-14",
   "id": "https://careers.rolls-royce.com/en",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1159,13 +1082,6 @@
   "checked": "2026-12-10",
   "id": "careers.ses.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "SKF": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.skf.com/group/careers",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Saab": {
@@ -1222,13 +1138,6 @@
   "checked": "2026-12-10",
   "id": "job.schindler.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "Shell": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.shell.com/careers.html",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Siemens": {
@@ -1350,13 +1259,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Tesco": {
-  "ats": "generic",
-  "checked": "2026-12-03",
-  "id": "https://www.tesco.com/careers/en-GB",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Thales": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1403,13 +1305,6 @@
   "ats": "generic",
   "checked": "2026-12-07",
   "id": "https://www.umicore.com/en/careers/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "UniCredit": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.unicreditgroup.eu/en/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -1537,13 +1432,6 @@
   "checked": "2026-12-11",
   "id": "https://careers.airbaltic.com/en",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "argenx": {
-  "ats": "workday",
-  "checked": "2026-12-13",
-  "id": "argenx.wd3.myworkdayjobs.com|argenx|External_Careers",
-  "note": "found on careers page",
   "ok": true
  },
  "bunq": {
