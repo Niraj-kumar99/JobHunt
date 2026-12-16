@@ -13,6 +13,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "ABN AMRO": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.abnamro.com/en/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "ASM International": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -146,6 +153,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Aviva": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://careers.aviva.co.uk/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "BAE Systems": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -216,6 +230,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Booksy": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://booksy.com/en-us/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-11",
@@ -242,13 +263,6 @@
   "checked": "2026-12-10",
   "id": "jobs.crh.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "Campari Group": {
-  "ats": "generic",
-  "checked": "2026-12-14",
-  "id": "https://www.camparigroup.com/en/careers",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Capgemini": {
@@ -297,6 +311,13 @@
   "ats": "generic",
   "checked": "2026-12-11",
   "id": "https://careers.dhl.com/amer/en",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "DNB": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.dnb.no/en/about-us/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -426,6 +447,13 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
+ "Eni": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.eni.com/en-IT/careers.html",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Erste Group": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -456,7 +484,7 @@
  },
  "Feedzai": {
   "ats": "generic",
-  "checked": "2026-12-01",
+  "checked": "2026-12-16",
   "id": "https://careers.feedzai.com/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -650,6 +678,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Kering": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.kering.com/en/talent/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Kerry Group": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -706,6 +741,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "LVMH": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.lvmh.com/join-us",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Legrand": {
   "ats": "generic",
   "checked": "2026-12-14",
@@ -734,6 +776,20 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Maersk": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.maersk.com/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Mango": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://jobs.mango.com/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Mapfre": {
   "ats": "successfactors",
   "checked": "2026-12-10",
@@ -745,6 +801,13 @@
   "ats": "generic",
   "checked": "2026-12-11",
   "id": "https://jobs.marksandspencer.com/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Mercedes-Benz Group": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://group.mercedes-benz.com/careers/",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -795,6 +858,13 @@
   "checked": "2026-12-11",
   "id": "jobs.neste.com",
   "note": "SuccessFactors career site",
+  "ok": true
+ },
+ "Nokia": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.nokia.com/careers/",
+  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Nord Security": {
@@ -1023,7 +1093,7 @@
  },
  "Rimac Group": {
   "ats": "generic",
-  "checked": "2026-12-01",
+  "checked": "2026-12-16",
   "id": "https://careers.rimac-group.com",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1033,13 +1103,6 @@
   "checked": "2026-12-11",
   "id": "https://www.riotinto.com/careers",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Roche": {
-  "ats": "workday",
-  "checked": "2026-12-13",
-  "id": "roche.wd3.myworkdayjobs.com|roche|roche-ext",
-  "note": "found via job search page",
   "ok": true
  },
  "Rohlik Group": {
@@ -1084,6 +1147,13 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
+ "SKF": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.skf.com/group/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Saab": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1096,13 +1166,6 @@
   "checked": "2026-12-11",
   "id": "https://www.sainsburys.jobs/",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Sandvik": {
-  "ats": "workday",
-  "checked": "2026-12-13",
-  "id": "sandvik.wd3.myworkdayjobs.com|sandvik|sandvik-jobs",
-  "note": "found on careers page",
   "ok": true
  },
  "Sanofi": {
@@ -1138,6 +1201,13 @@
   "checked": "2026-12-10",
   "id": "job.schindler.com",
   "note": "SuccessFactors career site",
+  "ok": true
+ },
+ "Shell": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.shell.com/careers.html",
+  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Siemens": {
@@ -1259,6 +1329,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Tesco": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.tesco.com/careers/en-GB",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Thales": {
   "ats": "generic",
   "checked": "2026-12-11",
@@ -1305,6 +1382,13 @@
   "ats": "generic",
   "checked": "2026-12-07",
   "id": "https://www.umicore.com/en/careers/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "UniCredit": {
+  "ats": "generic",
+  "checked": "2026-12-16",
+  "id": "https://www.unicreditgroup.eu/en/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -1450,7 +1534,7 @@
  },
  "Ørsted": {
   "ats": "generic",
-  "checked": "2026-12-01",
+  "checked": "2026-12-16",
   "id": "https://orsted.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
