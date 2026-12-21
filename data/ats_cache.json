@@ -1504,13 +1504,6 @@
   "note": "found on careers page",
   "ok": true
  },
- "thyssenkrupp": {
-  "ats": "workday",
-  "checked": "2026-12-06",
-  "id": "thyssenkruppmaterialsna.wd12.myworkdayjobs.com|thyssenkruppmaterialsna|1",
-  "note": "found via job search page",
-  "ok": true
- },
  "Ørsted": {
   "ats": "generic",
   "checked": "2026-12-16",
