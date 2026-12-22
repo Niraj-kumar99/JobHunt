@@ -582,7 +582,7 @@
  },
  "Heineken": {
   "ats": "generic",
-  "checked": "2026-12-07",
+  "checked": "2026-12-22",
   "id": "https://careers.theheinekencompany.com/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -591,13 +591,6 @@
   "ats": "generic",
   "checked": "2026-12-11",
   "id": "https://careers.hellofresh.com/global/en",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Henkel": {
-  "ats": "generic",
-  "checked": "2026-12-11",
-  "id": "https://www.henkel.com/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -1247,7 +1240,7 @@
  },
  "Spotify": {
   "ats": "generic",
-  "checked": "2026-12-07",
+  "checked": "2026-12-22",
   "id": "https://www.lifeatspotify.com/jobs",
   "note": "no job platform detected; reading page directly",
   "ok": true
