@@ -153,13 +153,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Aviva": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://careers.aviva.co.uk/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "BAE Systems": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -454,13 +447,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Equinor": {
-  "ats": "workday",
-  "checked": "2026-12-25",
-  "id": "equinor.wd3.myworkdayjobs.com|equinor|EQNR",
-  "note": "found on careers page",
-  "ok": true
- },
  "Erste Group": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -570,13 +556,6 @@
   "ats": "generic",
   "checked": "2026-12-26",
   "id": "https://deepmind.google/careers/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Grifols": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://www.grifols.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -795,6 +774,13 @@
   "checked": "2026-12-19",
   "id": "jobs.mapfre.com",
   "note": "SuccessFactors career site",
+  "ok": true
+ },
+ "Marks & Spencer": {
+  "ats": "generic",
+  "checked": "2026-12-27",
+  "id": "https://jobs.marksandspencer.com/",
+  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Mercedes-Benz Group": {
@@ -1368,13 +1354,6 @@
   "ats": "generic",
   "checked": "2026-12-19",
   "id": "https://www.umicore.com/en/careers/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "UniCredit": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://www.unicreditgroup.eu/en/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
