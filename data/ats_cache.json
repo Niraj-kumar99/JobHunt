@@ -974,7 +974,7 @@
  },
  "Porsche": {
   "ats": "generic",
-  "checked": "2026-12-13",
+  "checked": "2026-12-28",
   "id": "https://jobs.porsche.com/index.php?ac=start",
   "note": "no job platform detected; reading page directly",
   "ok": true
