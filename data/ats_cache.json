@@ -223,13 +223,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Booksy": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://booksy.com/en-us/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-26",
@@ -256,6 +249,13 @@
   "checked": "2026-12-19",
   "id": "jobs.crh.com",
   "note": "SuccessFactors career site",
+  "ok": true
+ },
+ "Campari Group": {
+  "ats": "generic",
+  "checked": "2026-12-29",
+  "id": "https://www.camparigroup.com/en/careers",
+  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Capgemini": {
@@ -510,13 +510,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Galp": {
-  "ats": "successfactors",
-  "checked": "2026-12-26",
-  "id": "jobs.galp.com",
-  "note": "SuccessFactors career site",
-  "ok": true
- },
  "Genmab": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -556,6 +549,13 @@
   "ats": "generic",
   "checked": "2026-12-26",
   "id": "https://deepmind.google/careers/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Grifols": {
+  "ats": "generic",
+  "checked": "2026-12-29",
+  "id": "https://www.grifols.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -752,13 +752,6 @@
   "ats": "generic",
   "checked": "2026-12-26",
   "id": "https://lovable.dev/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Maersk": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://www.maersk.com/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -1086,7 +1079,7 @@
  },
  "Rolls-Royce": {
   "ats": "generic",
-  "checked": "2026-12-14",
+  "checked": "2026-12-29",
   "id": "https://careers.rolls-royce.com/en",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1123,6 +1116,13 @@
   "ats": "generic",
   "checked": "2026-12-16",
   "id": "https://www.skf.com/group/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "STMicroelectronics": {
+  "ats": "generic",
+  "checked": "2026-12-29",
+  "id": "https://www.st.com/content/st_com/en/about/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
