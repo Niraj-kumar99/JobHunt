@@ -223,6 +223,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Booksy": {
+  "ats": "generic",
+  "checked": "2026-12-30",
+  "id": "https://booksy.com/en-us/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-26",
@@ -510,6 +517,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Galp": {
+  "ats": "successfactors",
+  "checked": "2026-12-30",
+  "id": "jobs.galp.com",
+  "note": "SuccessFactors career site",
+  "ok": true
+ },
  "Genmab": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -724,13 +738,6 @@
   "ats": "generic",
   "checked": "2026-12-16",
   "id": "https://www.lvmh.com/join-us",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Legrand": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://www.legrand.com/en/working-at-legrand",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
