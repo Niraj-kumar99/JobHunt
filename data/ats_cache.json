@@ -15,7 +15,7 @@
  },
  "ABN AMRO": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.abnamro.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -223,13 +223,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Booksy": {
-  "ats": "generic",
-  "checked": "2026-12-30",
-  "id": "https://booksy.com/en-us/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-26",
@@ -300,6 +293,13 @@
   "note": "SuccessFactors career site",
   "ok": true
  },
+ "Commerzbank": {
+  "ats": "generic",
+  "checked": "2026-12-31",
+  "id": "https://kunden.commerzbank.de/lp/login?CIF_Check=true",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Continental": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -316,7 +316,7 @@
  },
  "DNB": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.dnb.no/en/about-us/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -449,7 +449,7 @@
  },
  "Eni": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.eni.com/en-IT/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -484,7 +484,7 @@
  },
  "Feedzai": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://careers.feedzai.com/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -601,6 +601,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Henkel": {
+  "ats": "generic",
+  "checked": "2026-12-31",
+  "id": "https://www.henkel.com/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Holcim": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -673,7 +680,7 @@
  },
  "Kering": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.kering.com/en/talent/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -736,8 +743,15 @@
  },
  "LVMH": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.lvmh.com/join-us",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "Legrand": {
+  "ats": "generic",
+  "checked": "2026-12-31",
+  "id": "https://www.legrand.com/en/working-at-legrand",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -785,7 +799,7 @@
  },
  "Mercedes-Benz Group": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://group.mercedes-benz.com/careers/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -841,7 +855,7 @@
  },
  "Nokia": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.nokia.com/careers/",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1121,7 +1135,7 @@
  },
  "SKF": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.skf.com/group/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1184,7 +1198,7 @@
  },
  "Shell": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://www.shell.com/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1492,7 +1506,7 @@
  },
  "Ørsted": {
   "ats": "generic",
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "id": "https://orsted.com/en/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
