@@ -223,6 +223,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Booksy": {
+  "ats": "generic",
+  "checked": "2027-01-01",
+  "id": "https://booksy.com/en-us/",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-26",
@@ -249,13 +256,6 @@
   "checked": "2026-12-19",
   "id": "jobs.crh.com",
   "note": "SuccessFactors career site",
-  "ok": true
- },
- "Campari Group": {
-  "ats": "generic",
-  "checked": "2026-12-29",
-  "id": "https://www.camparigroup.com/en/careers",
-  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Capgemini": {
@@ -776,6 +776,13 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
+ "Maersk": {
+  "ats": "generic",
+  "checked": "2027-01-01",
+  "id": "https://www.maersk.com/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
  "Mango": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -1137,13 +1144,6 @@
   "ats": "generic",
   "checked": "2026-12-31",
   "id": "https://www.skf.com/group/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "STMicroelectronics": {
-  "ats": "generic",
-  "checked": "2026-12-29",
-  "id": "https://www.st.com/content/st_com/en/about/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
