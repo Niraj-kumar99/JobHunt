@@ -111,13 +111,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Andritz": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://www.andritz.com/group-en/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Anglo American": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -223,13 +216,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Booksy": {
-  "ats": "generic",
-  "checked": "2027-01-01",
-  "id": "https://booksy.com/en-us/",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Bosch": {
   "ats": "smartrecruiters",
   "checked": "2026-12-26",
@@ -256,6 +242,13 @@
   "checked": "2026-12-19",
   "id": "jobs.crh.com",
   "note": "SuccessFactors career site",
+  "ok": true
+ },
+ "Campari Group": {
+  "ats": "generic",
+  "checked": "2027-01-02",
+  "id": "https://www.camparigroup.com/en/careers",
+  "note": "no job platform detected; reading page directly",
   "ok": true
  },
  "Capgemini": {
@@ -503,25 +496,11 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Fortum": {
-  "ats": "successfactors",
-  "checked": "2026-12-18",
-  "id": "jobs.fortum.com",
-  "note": "SuccessFactors career site",
-  "ok": true
- },
  "GSK": {
   "ats": "generic",
   "checked": "2026-12-26",
   "id": "https://www.gsk.com/en-gb/careers/",
   "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Galp": {
-  "ats": "successfactors",
-  "checked": "2026-12-30",
-  "id": "jobs.galp.com",
-  "note": "SuccessFactors career site",
   "ok": true
  },
  "Genmab": {
@@ -748,13 +727,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Legrand": {
-  "ats": "generic",
-  "checked": "2026-12-31",
-  "id": "https://www.legrand.com/en/working-at-legrand",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Lidl": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -773,13 +745,6 @@
   "ats": "generic",
   "checked": "2026-12-26",
   "id": "https://lovable.dev/careers",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
- "Maersk": {
-  "ats": "generic",
-  "checked": "2027-01-01",
-  "id": "https://www.maersk.com/careers",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
@@ -890,7 +855,7 @@
  },
  "ORLEN": {
   "ats": "generic",
-  "checked": "2026-12-18",
+  "checked": "2027-01-02",
   "id": "https://www.orlen.pl/en/career",
   "note": "no job platform detected; reading page directly",
   "ok": true
@@ -1084,13 +1049,6 @@
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
- "Rimac Group": {
-  "ats": "generic",
-  "checked": "2026-12-26",
-  "id": "https://careers.rimac-group.com",
-  "note": "no job platform detected; reading page directly",
-  "ok": true
- },
  "Rio Tinto": {
   "ats": "generic",
   "checked": "2026-12-26",
@@ -1144,6 +1102,13 @@
   "ats": "generic",
   "checked": "2026-12-31",
   "id": "https://www.skf.com/group/careers",
+  "note": "no job platform detected; reading page directly",
+  "ok": true
+ },
+ "STMicroelectronics": {
+  "ats": "generic",
+  "checked": "2027-01-02",
+  "id": "https://www.st.com/content/st_com/en/about/careers.html",
   "note": "no job platform detected; reading page directly",
   "ok": true
  },
